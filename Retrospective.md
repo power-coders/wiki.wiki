@@ -11,7 +11,7 @@ Note everything that might help others to improve their courses.
 * provide detailed curriculum and lecture notes (ahead of time)
 * give existing project and clear tasks to improve / implement additional features
 * explain box model as a picture on wall with border (idea from yusuf)
- 
+[[images/box-model-illustration.jpg]]
 
 ### Stop doing
 * Don't flip back and forth between lecture (beamer) and exercises
