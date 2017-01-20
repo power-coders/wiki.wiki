@@ -33,5 +33,6 @@ Note everything that might help others to improve their courses.
 * Support with Laptops & other technical material (mice, earphones, laptop bag --> mentors?)
 * Less talking, more doing
 * Clear explanations
+* Phone call and info exchange between teacher hand-off
 
 ## Week 2
